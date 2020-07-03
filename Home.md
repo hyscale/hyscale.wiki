@@ -1,3 +1,3 @@
-[Roadmap](https://github.com/hyscale/hyscale/wiki/Roadmap): The roadmap plan for HyScale releases
+[Roadmap](https://github.com/hyscale/hyscale/wiki/Roadmap): Here is the roadmap for future HyScale releases
 
-[Tutorial](https://www.hyscale.io/tutorial/get-started/): Getting started with HyScale
+[Tutorial](https://www.hyscale.io/tutorial/get-started/): Here is a step by step tutorial to getting started with HyScale
