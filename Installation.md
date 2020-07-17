@@ -9,6 +9,8 @@ To use HyScale to deploy your services to K8s, you must have the following confi
 If you do not have access to a kubernetes cluster and wish to deploy your application to a local cluster on your machine, you could try setting up [minikube](https://kubernetes.io/docs/tasks/tools/install-minikube/) or [kind](https://github.com/kubernetes-sigs/kind).
 
 
+***
+
 ## Installation
 
 ### Linux
