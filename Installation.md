@@ -11,7 +11,7 @@ If you do not have access to a kubernetes cluster and wish to deploy your applic
 
 ## Installation
 
-#### Linux
+### Linux
 
 Open your terminal and enter the following:
 
@@ -19,7 +19,7 @@ Open your terminal and enter the following:
 curl -sSL https://get.hyscale.io | bash
 ```
 
-#### Mac 
+### Mac 
 Usage Pre-Requisites:
 
 * JDK version 11 and above
@@ -56,6 +56,9 @@ Usage Pre-Requisites:
     hyscale.ps1 --version
 
 *Note: The first time run would take time as the script downloads the required binary file. If you get an execution error, please set execution policy for current user, for more info refer [here](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershell-7) *
+
+
+***
 
 
 Note: Verified on CentOS, Ubuntu, Debian Linux, Mac and Windows.
