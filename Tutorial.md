@@ -193,4 +193,4 @@ where ```myservice``` is the name of your service (same as your hspec file name 
 hyscale get service logs -s `<myservice>` -n `<my-namespace>` -a `<my-app-name>`
 ```
 
-For all possible commands, see the App-Centric Ops & Commands
+For all possible commands, see [App-Centric Ops & Commands](https://github.com/hyscale/hyscale/blob/master/docs/hyscale-commands-reference.md)
