@@ -102,6 +102,10 @@ startCommands: <start-command with args>    # command+args in k8s yaml, override
 
 ***
 
+For the complete hspec reference,see [here](https://github.com/hyscale/hspec/blob/master/docs/hyscale-spec-reference.md).
+
+***
+
 ### Using HyScale to build your image (optional)
 
 #### Building from source / binaries
