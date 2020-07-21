@@ -8,6 +8,10 @@ The hyscale tool reads the supplied hspec and performs the necessary actions nee
 
 ***
 
+For the complete hspec reference, see [here](https://github.com/hyscale/hspec/blob/master/docs/hyscale-spec-reference.md).
+
+***
+
 
 ### Preparing your first (and basic) service spec ("hspec")
 
@@ -99,10 +103,6 @@ cpu: 3
 
 startCommands: <start-command with args>    # command+args in k8s yaml, overrides ENTRYPOINT+CMD
 ```
-
-***
-
-For the complete hspec reference,see [here](https://github.com/hyscale/hspec/blob/master/docs/hyscale-spec-reference.md).
 
 ***
 
