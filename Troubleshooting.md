@@ -16,7 +16,7 @@ Another example could be a ‘Pending Pod’, what could be the problem ? In thi
 
 ***
 
-Below table shows several of complex error message by Kubernetes and the possible causes as determined by HyScale,
+Below table shows several of complex error messages in Kubernetes and the possible causes as determined by HyScale,
  in a simple and understandable way.
 
 <table class="tg">
@@ -80,7 +80,7 @@ The following flow chart explains the troubleshooting flow for any deployments i
 
 <img src="https://github.com/hyscale/hyscale/blob/master/docs/images/troubleshooting.jpg"/>
 
-Base Image Credit: [learnk8s.io](https://learnk8s.io/troubleshooting-deployments)
+Concept Image Credit: [learnk8s.io](https://learnk8s.io/troubleshooting-deployments)
 
 The greyed out boxes indicate error conditions which occur in a plain kubernetes deployments but are prevented by deploying using HyScale because it automates the process of kubernetes yaml generation. 
 
