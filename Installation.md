@@ -52,7 +52,7 @@ curl -sSL https://get.hyscale.io | bash
 
     hyscale --version
 
-_Note: The first time run would take time as the script downloads the required binary file. If you get an execution error, please set execution policy for current user, for more info refer [here](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershell-7)_
+_Note: The first time run would take time as the script downloads the required binary file._
 
 
 ***
