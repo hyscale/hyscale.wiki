@@ -52,8 +52,8 @@ curl -sSL https://get.hyscale.io | bash
 
     hyscale --version
 
-_Note: The first time run would take time as the script downloads the required binary file._
 
+_Note: The first time run would take time as the script downloads the required image._
 
 ***
 
