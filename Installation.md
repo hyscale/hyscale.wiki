@@ -22,9 +22,6 @@ curl -sSL https://get.hyscale.io | bash
 ```
 
 ### Mac 
-Usage Pre-Requisites:
-
-* JDK version 11 and above
 
 1.Download the latest stable release:
 
@@ -43,21 +40,19 @@ Usage Pre-Requisites:
 
 
 ### Windows
-Usage Pre-Requisites:
 
-* JDK version 11 and above
 
 1.Download the latest stable release from this [link](https://get.hyscale.io/win) Or run the below command in powershell.
 
-     Invoke-WebRequest -Uri https://get.hyscale.io/win -OutFile hyscale.ps1               
+     Invoke-WebRequest -Uri https://get.hyscale.io/win -OutFile hyscale.exe               
 
-2.Add the downloaded hyscale.ps1 to your PATH
+2.Add the downloaded hyscale.exe to your PATH
 
 3.Verify the installation by running the below command in the powershell window.
 
-    hyscale.ps1 --version
+    hyscale.exe --version
 
-*Note: The first time run would take time as the script downloads the required binary file. If you get an execution error, please set execution policy for current user, for more info refer [here](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershell-7) *
+_Note: The first time run would take time as the script downloads the required binary file. If you get an execution error, please set execution policy for current user, for more info refer [here](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershell-7)_
 
 
 ***
