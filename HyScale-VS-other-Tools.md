@@ -1,1 +1,1 @@
-![hyscale vs others](https://github.com/hyscale/hyscale/blob/master/docs/images/HyScale-vs-Others.jpg)
+![hyscale vs others](https://github.com/hyscale/hyscale/blob/docs-update/docs/images/Hyscale-vs-Others.jpg)
