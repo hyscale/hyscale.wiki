@@ -6,6 +6,10 @@ This project is aimed at building an abstraction framework over K8s (for app dep
 
 [Tutorial](https://github.com/hyscale/hyscale/wiki/Tutorial): Here is a step by step tutorial to getting started using HyScale
 
+[Abstraction over k8s](https://github.com/hyscale/hyscale/wiki/App-centric-Abstraction): Here is the document on Application centric Abstraction.
+
+[Comparision](https://github.com/hyscale/hyscale/wiki/HyScale-VS-other-Tools): Here is a document on How HyScale compares to other tools
+
 [Roadmap](https://github.com/hyscale/hyscale/wiki/Roadmap): Here is the roadmap for future HyScale releases
 
 ***
