@@ -11,7 +11,7 @@ OTS applications are those which are readily available. One just need to pick th
 Some examples of OTS applications are mysql, redis, kafka, rabbitmq etc. In kubernetes, you can find helm charts for majority of OTS applications. This feature is to Support Helm workload support in HyScale Hence providing an Unified approach to deal with both bespoke and OTS applications.
 
 #### 3. Ingress Support ####
-Ingress support for application. Abstract out ingress settings in hspec. Automatically generate Ingress Rules and provision ingress controller for the application in a namespace.
+Ingress support for application. Take abstracted ingress settings through hspec and then automatically generate Ingress Rules and provision ingress controller for the application in a namespace.
 Support for multiple ingress controller providers like nginx, traefik, kong etc and an ability to select any ingress controller and generate Ingress Rules according to the selection.
 
 #### 4. Hspec generator ####
