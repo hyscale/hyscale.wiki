@@ -4,7 +4,7 @@ To require developers/devops to prepare YAML files for all such one-off operatio
 
 #### Example
 
-A developer is trying to test a DB schema migration, so before deployment, she may want to take a backup of his DB service+data. Typically, to do this she has to resolve the podname, PVC name, etc and then prepare relevant YAMLs to operate on the Kubernetes resources like VolumeSnapshot, PersistentVolumes, etc. HyScale wraps all these things in the form of **“App-centric Ops”**.
+A developer is trying to test a DB schema migration, so before deployment, she may want to take a backup of their DB service+data. Typically, to do this she has to resolve the podname, PVC name, etc and then prepare relevant YAMLs to operate on the Kubernetes resources like VolumeSnapshot, PersistentVolumes, etc. HyScale wraps all these things in the form of **“App-centric Ops”**.
 
 #### App-Centric Abstraction for Ops
 
