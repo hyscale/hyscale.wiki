@@ -8,7 +8,7 @@ Repeatable tasks like taking a backup, restoring an app from backup, exec to a s
  
 #### 2. OTS (Off-the-Shelf) Services support ####
 OTS applications are those which are readily available. One just need to pick them by specific version and use it in an overall application.
-Some examples of OTS applications are mysql, redis, kafka, rabbitmq etc. In kubernetes, you can find helm charts for majority of OTS applications. This feature is to Support Helm workload support in HyScale Hence providing an Unified approach to deal with both bespoke and OTS applications.
+Some examples of OTS applications are mysql, redis, kafka, rabbitmq etc. In kubernetes, you can find helm charts for majority of OTS applications. This feature is to Support Helm workload support in HyScale, Hence providing an Unified approach to deal with both bespoke and OTS services.
 
 #### 3. Ingress Support ####
 Ingress support for application. Take abstracted ingress settings through hspec and then automatically generate Ingress Rules and provision ingress controller for the application in a namespace.
