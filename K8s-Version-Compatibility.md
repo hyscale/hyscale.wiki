@@ -83,6 +83,16 @@ Key:
     <td class="tg-0lax">✔️</td>
     <td class="tg-0lax">✔️</td>
   </tr>
+<tr>
+    <td class="tg-cly1">1.0.0</td>
+    <td class="tg-0lax">+</td>
+    <td class="tg-0lax">+</td>
+    <td class="tg-0lax">+</td>
+    <td class="tg-0lax">✔️</td>
+    <td class="tg-0lax">✔️</td>
+    <td class="tg-0lax">✔️</td>
+    <td class="tg-0lax">✔️</td>
+  </tr>
 </table>
 
 ***
@@ -158,6 +168,17 @@ Key:
   </tr>
   <tr>
     <td class="tg-0lax">0.9.9.x</td>
+    <td class="tg-cly1">✔️</td>
+    <td class="tg-cly1">✔️</td>
+    <td class="tg-0lax">✔️</td>
+    <td class="tg-0lax">✔️</td>
+    <td class="tg-0lax">✔️</td>
+    <td class="tg-0lax">✔️</td>
+    <td class="tg-0lax">✔️</td>
+    <td class="tg-0lax">✔️</td>
+  </tr>
+<tr>
+    <td class="tg-0lax">1.0.0</td>
     <td class="tg-cly1">✔️</td>
     <td class="tg-cly1">✔️</td>
     <td class="tg-0lax">✔️</td>
